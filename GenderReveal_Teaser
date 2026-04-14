@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ralph & Rein Gender Reveal Invitation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffb6c1, #add8e6);
+      text-align: center;
+      padding: 40px;
+      color: #333;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .details {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      width: 70%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .program {
+      text-align: left;
+      margin-top: 20px;
+    }
+    .program h2 {
+      text-align: center;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #d63384;
+    }
+  </style>
+</head>
+<body>
+  <h1>✨ What Will It Be? ✨</h1>
+  <h2>He ❤️ She</h2>
+  <p>Please join us for a <span class="highlight">Baby Shower & Gender Reveal Party</span></p>
+
+  <div class="details">
+    <p><strong>Date:</strong> May 10, 2026</p>
+    <p><strong>Time:</strong> 2:30 PM (Program 3:00–5:00 PM)</p>
+    <p><strong>Venue:</strong> Sip & Click: A Studio Café<br>
+    #194 Don Fabian, Commonwealth QC<br>
+    2nd floor of Marlou Reyes Salon</p>
+    <p><strong>Dress Code:</strong> Pink 💖 or Blue 💙</p>
+  </div>
+
+  <div class="program">
+    <h2>Program Schedule</h2>
+    <ul>
+      <li>3:00 PM – Guest Arrival & Registration (Team Boy / Team Girl stickers)</li>
+      <li>3:15 PM – Opening Program & Parents’ Message</li>
+      <li>3:20 PM – Game 1</li>
+      <li>3:35 PM – Game 2</li>
+      <li>3:50 PM – Game 3</li>
+      <li>4:05 PM – Final Guess & Hype</li>
+      <li>4:10 PM – 🎉 Gender Reveal Moment 🎉 (Balloon Pop)</li>
+      <li>4:15 PM – Parents’ Thank You Message</li>
+      <li>4:20 PM – Food Serving Starts</li>
+      <li>4:25 PM – Gift Giving & Opening (while eating)</li>
+      <li>4:45 PM – Photo Session</li>
+      <li>5:00 PM – End of Program</li>
+    </ul>
+  </div>
+
+  <p>Please RSVP by May 1, 2026</p>
+</body>
+</html>
